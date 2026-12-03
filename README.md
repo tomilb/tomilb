@@ -1,11 +1,5 @@
 ## Tomas Larguet Bueno
 
-<div align="center">
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=tomilb&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F231841345%3Fu%3D11f5bb1468707f01f5eb3341b97996e85b902082%26v%3D4" alt="tomilb hero visual" />
-</p>
-
 <p><b>AI & Platform Engineer | Python · AWS · Docker · Terraform</b></p>
 
 </div>
@@ -44,7 +38,3 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
 
-
-## Get in touch
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/www.linkedin.com/in/tomás-larguet-bueno-7552b2294/) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tlarguettt@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/tomilb)
