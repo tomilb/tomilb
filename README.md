@@ -10,9 +10,11 @@
 
 </div>
 
+
 ## About
 
 > Electronics & automation engineer moving into AI/platform engineering. Python, FastAPI, AWS, Docker. MCP, RAG and agents.
+
 
 
 ## Projects
@@ -22,20 +24,13 @@
 <tr><td width="32%"><b><a href="https://github.com/tomilb/industrial-data-platform">industrial-data-platform</a></b></td><td>Industrial sensor data simulation and REST API - Phase 1 of 3<br/><sub>Python · 0 stars</sub></td></tr>
 </table>
 
+
 ## Tech stack
 
 #### Languages & data
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-30363d?style=flat-square)
-![Cypher](https://img.shields.io/badge/Cypher-30363d?style=flat-square)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-#### AI & agents
-![MCP](https://img.shields.io/badge/MCP-30363d?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-30363d?style=flat-square)
-![Knowledge graphs](https://img.shields.io/badge/Knowledge_graphs-30363d?style=flat-square)
-![Agents](https://img.shields.io/badge/Agents-30363d?style=flat-square)
 
 #### DevOps & testing
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
@@ -48,7 +43,7 @@
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+
 
 ## Get in touch
 
